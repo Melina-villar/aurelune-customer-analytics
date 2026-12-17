@@ -1,0 +1,401 @@
+ID_cliente,Zona,Data_iscrizione,Numero_richieste,Importo_totale_speso,Giorni_ultima_richiesta,Categoria_preferita,Importo_medio_prenotazione
+AUR0001,Nord,2026-07-09,5,463.43,27,Ciglia e sopracciglia,92.69
+AUR0002,Nord,2026-04-10,1,54.65,224,Pedicure,54.65
+AUR0003,Nord,2026-11-13,2,213.09,30,Trattamenti corpo,106.54
+AUR0004,Sud,2026-04-18,6,380.74,83,Make-up,63.46
+AUR0005,Nord,2026-02-18,12,697.4,4,Pedicure,58.12
+AUR0006,Isole,2026-05-13,20,1966.52,10,Trattamenti viso,98.33
+AUR0007,Centro,2026-02-19,12,1225.67,3,Trattamenti corpo,102.14
+AUR0008,Sud,2026-04-04,3,152.88,195,Manicure,50.96
+AUR0009,Centro,2025-12-30,7,279.39,21,Pedicure,39.91
+AUR0010,Isole,2026-12-02,2,193.0,10,Make-up,96.5
+AUR0011,Nord,2026-01-07,13,1042.91,19,Hair styling,80.22
+AUR0012,Nord,2026-01-26,4,386.28,136,Trattamenti viso,96.57
+AUR0013,Nord,2026-04-18,4,369.11,189,Hair styling,92.28
+AUR0014,Sud,2026-03-05,13,848.91,7,Hair styling,65.3
+AUR0015,Centro,2026-05-13,10,205.11,13,Manicure,20.51
+AUR0016,Isole,2026-04-24,11,420.5,8,Ciglia e sopracciglia,38.23
+AUR0017,Nord,2026-06-20,10,566.25,13,Trattamenti corpo,56.62
+AUR0018,Nord,2026-05-15,7,285.96,72,Trattamenti corpo,40.85
+AUR0019,Isole,2026-04-13,7,835.32,99,Hair styling,119.33
+AUR0020,Nord,2026-01-25,11,338.99,18,Pedicure,30.82
+AUR0021,Nord,2026-04-19,2,141.8,68,Ciglia e sopracciglia,70.9
+AUR0022,Isole,2025-12-18,18,1927.97,12,Trattamenti corpo,107.11
+AUR0023,Isole,2026-03-11,19,1032.32,8,Trattamenti drenanti,54.33
+AUR0024,Isole,2026-04-26,3,260.08,74,Make-up,86.69
+AUR0025,Isole,2026-07-30,5,340.29,78,Hair styling,68.06
+AUR0026,Sud,2026-12-02,1,87.9,4,Trattamenti viso,87.9
+AUR0027,Isole,2026-01-15,20,983.82,14,Trattamenti drenanti,49.19
+AUR0028,Centro,2025-12-27,6,681.2,61,Make-up,113.53
+AUR0029,Centro,2026-01-10,4,185.8,19,Trattamenti drenanti,46.45
+AUR0030,Nord,2026-04-17,9,364.76,15,Ciglia e sopracciglia,40.53
+AUR0031,Nord,2026-07-08,2,214.74,73,Make-up,107.37
+AUR0032,Nord,2026-03-15,16,699.21,3,Trattamenti viso,43.7
+AUR0033,Nord,2026-04-27,13,967.06,17,Trattamenti drenanti,74.39
+AUR0034,Nord,2026-04-19,1,83.83,142,Ciglia e sopracciglia,83.83
+AUR0035,Nord,2026-02-07,3,177.86,136,Make-up,59.29
+AUR0036,Nord,2026-04-21,3,217.3,164,Ciglia e sopracciglia,72.43
+AUR0037,Centro,2026-02-28,15,874.21,2,Trattamenti viso,58.28
+AUR0038,Isole,2026-01-18,17,1246.69,2,Trattamenti corpo,73.33
+AUR0039,Sud,2026-10-22,1,63.56,53,Manicure,63.56
+AUR0040,Centro,2026-01-01,2,78.76,31,Ciglia e sopracciglia,39.38
+AUR0041,Sud,2026-03-28,9,494.17,11,Trattamenti corpo,54.91
+AUR0042,Centro,2025-12-31,3,235.33,52,Trattamenti drenanti,78.44
+AUR0043,Centro,2026-04-03,18,1679.24,19,Ciglia e sopracciglia,93.29
+AUR0044,Isole,2026-03-15,1,94.18,207,Trattamenti viso,94.18
+AUR0045,Centro,2026-03-07,10,1064.66,17,Trattamenti corpo,106.47
+AUR0046,Isole,2026-11-24,2,121.32,16,Make-up,60.66
+AUR0047,Isole,2026-05-18,13,731.01,2,Hair styling,56.23
+AUR0048,Sud,2026-01-12,4,103.05,37,Manicure,25.76
+AUR0049,Sud,2026-09-01,5,177.78,18,Manicure,35.56
+AUR0050,Sud,2026-01-17,20,1562.13,18,Trattamenti drenanti,78.11
+AUR0051,Sud,2026-04-01,1,32.54,201,Manicure,32.54
+AUR0052,Nord,2026-11-20,2,134.82,0,Ciglia e sopracciglia,67.41
+AUR0053,Isole,2026-03-07,2,160.55,168,Make-up,80.28
+AUR0054,Nord,2026-02-08,2,83.3,240,Manicure,41.65
+AUR0055,Centro,2026-07-15,7,464.87,77,Trattamenti corpo,66.41
+AUR0056,Nord,2026-03-17,1,99.86,127,Make-up,99.86
+AUR0057,Nord,2026-05-05,15,699.58,14,Pedicure,46.64
+AUR0058,Sud,2026-02-11,20,1426.87,14,Ciglia e sopracciglia,71.34
+AUR0059,Sud,2026-06-18,14,1294.62,14,Trattamenti corpo,92.47
+AUR0060,Isole,2026-06-03,17,1285.18,6,Hair styling,75.6
+AUR0061,Sud,2026-05-13,6,276.62,42,Trattamenti drenanti,46.1
+AUR0062,Nord,2026-03-27,17,852.7,12,Trattamenti viso,50.16
+AUR0063,Nord,2026-03-28,4,210.48,129,Pedicure,52.62
+AUR0064,Nord,2026-05-21,5,423.1,48,Make-up,84.62
+AUR0065,Isole,2026-03-30,17,967.88,9,Trattamenti viso,56.93
+AUR0066,Isole,2026-01-26,4,319.44,70,Make-up,79.86
+AUR0067,Centro,2026-02-20,8,477.67,6,Hair styling,59.71
+AUR0068,Isole,2026-01-18,3,104.93,181,Pedicure,34.98
+AUR0069,Sud,2026-04-27,16,1181.57,3,Trattamenti drenanti,73.85
+AUR0070,Isole,2026-03-17,4,440.71,214,Hair styling,110.18
+AUR0071,Isole,2026-11-30,3,177.38,5,Pedicure,59.13
+AUR0072,Centro,2025-12-24,16,1209.95,2,Trattamenti drenanti,75.62
+AUR0073,Isole,2025-12-24,20,1128.12,12,Make-up,56.41
+AUR0074,Centro,2026-02-13,3,196.6,203,Ciglia e sopracciglia,65.53
+AUR0075,Nord,2026-10-25,1,51.87,25,Pedicure,51.87
+AUR0076,Centro,2026-11-30,3,166.38,3,Hair styling,55.46
+AUR0077,Sud,2026-12-05,2,87.47,7,Trattamenti viso,43.74
+AUR0078,Sud,2025-12-31,9,852.89,13,Make-up,94.77
+AUR0079,Isole,2026-05-31,2,85.17,31,Trattamenti viso,42.58
+AUR0080,Sud,2026-05-14,14,898.63,3,Trattamenti drenanti,64.19
+AUR0081,Nord,2026-02-19,4,255.24,227,Hair styling,63.81
+AUR0082,Nord,2026-04-25,3,197.57,90,Trattamenti drenanti,65.86
+AUR0083,Nord,2026-04-18,13,1176.98,8,Trattamenti drenanti,90.54
+AUR0084,Nord,2026-04-22,10,870.2,5,Ciglia e sopracciglia,87.02
+AUR0085,Sud,2026-01-18,11,783.0,13,Ciglia e sopracciglia,71.18
+AUR0086,Centro,2026-04-10,14,920.25,8,Trattamenti drenanti,65.73
+AUR0087,Sud,2026-11-03,1,66.68,22,Hair styling,66.68
+AUR0088,Nord,2026-04-17,2,140.66,80,Trattamenti viso,70.33
+AUR0089,Isole,2026-03-02,3,206.2,170,Trattamenti drenanti,68.73
+AUR0090,Non specificata,2026-03-14,3,155.01,78,Trattamenti corpo,51.67
+AUR0091,Sud,2026-05-19,11,873.94,7,Hair styling,79.45
+AUR0092,Nord,2026-11-08,1,84.5,36,Ciglia e sopracciglia,84.5
+AUR0093,Nord,2026-12-07,2,166.74,1,Ciglia e sopracciglia,83.37
+AUR0094,Sud,2026-05-14,7,341.95,27,Make-up,48.85
+AUR0095,Isole,2026-11-17,3,228.86,28,Hair styling,76.29
+AUR0096,Nord,2026-03-20,3,254.64,41,Trattamenti corpo,84.88
+AUR0097,Sud,2026-07-02,5,292.84,25,Pedicure,58.57
+AUR0098,Isole,2026-04-28,3,219.14,60,Ciglia e sopracciglia,73.05
+AUR0099,Centro,2026-03-09,9,240.48,1,Hair styling,26.72
+AUR0100,Isole,2026-03-13,11,676.64,5,Manicure,61.51
+AUR0101,Isole,2026-03-07,8,557.51,9,Trattamenti corpo,69.69
+AUR0102,Nord,2026-02-07,4,154.39,37,Ciglia e sopracciglia,38.6
+AUR0103,Nord,2026-03-23,11,1184.04,1,Hair styling,107.64
+AUR0104,Sud,2026-04-13,2,70.17,67,Manicure,35.08
+AUR0105,Isole,2025-12-26,2,84.85,160,Trattamenti viso,42.42
+AUR0106,Isole,2026-03-23,18,1035.22,6,Trattamenti viso,57.51
+AUR0107,Centro,2026-08-23,4,161.44,73,Manicure,40.36
+AUR0108,Sud,2026-11-17,1,41.59,6,Ciglia e sopracciglia,41.59
+AUR0109,Nord,2026-01-11,8,638.2,11,Trattamenti drenanti,79.78
+AUR0110,Isole,2026-05-03,14,1636.4,17,Make-up,116.89
+AUR0111,Nord,2026-02-23,13,553.5,8,Pedicure,42.58
+AUR0112,Nord,2026-01-31,14,791.63,19,Trattamenti drenanti,56.54
+AUR0113,Sud,2026-03-21,2,147.5,148,Ciglia e sopracciglia,73.75
+AUR0114,Nord,2026-04-06,4,138.4,138,Ciglia e sopracciglia,34.6
+AUR0115,Centro,2026-03-18,3,132.15,80,Manicure,44.05
+AUR0116,Nord,2026-01-18,2,104.84,170,Make-up,52.42
+AUR0117,Nord,2026-03-24,3,259.29,222,Trattamenti drenanti,86.43
+AUR0118,Centro,2026-03-03,9,378.28,1,Make-up,42.03
+AUR0119,Isole,2026-03-03,3,202.32,212,Trattamenti drenanti,67.44
+AUR0120,Nord,2025-12-28,6,283.73,86,Trattamenti corpo,47.29
+AUR0121,Sud,2026-02-14,3,233.67,216,Hair styling,77.89
+AUR0122,Isole,2026-03-18,4,391.13,207,Make-up,97.78
+AUR0123,Isole,2026-01-28,11,844.43,20,Ciglia e sopracciglia,76.77
+AUR0124,Nord,2026-04-27,9,668.94,7,Ciglia e sopracciglia,74.33
+AUR0125,Nord,2026-03-28,10,527.0,16,Trattamenti corpo,52.7
+AUR0126,Isole,2026-03-05,3,334.53,16,Hair styling,111.51
+AUR0127,Nord,2026-04-11,2,75.41,121,Pedicure,37.7
+AUR0128,Sud,2026-04-02,1,39.33,156,Pedicure,39.33
+AUR0129,Centro,2026-04-29,19,1836.34,3,Trattamenti viso,96.65
+AUR0130,Centro,2026-06-20,3,126.18,44,Pedicure,42.06
+AUR0131,Centro,2026-05-04,2,117.61,95,Trattamenti corpo,58.8
+AUR0132,Isole,2026-05-27,14,1213.71,9,Make-up,86.69
+AUR0133,Sud,2026-06-17,17,1332.55,13,Ciglia e sopracciglia,78.39
+AUR0134,Nord,2026-04-12,9,413.49,10,Manicure,45.94
+AUR0135,Centro,2026-04-05,1,79.8,144,Make-up,79.8
+AUR0136,Isole,2026-02-24,17,1551.3,6,Trattamenti corpo,91.25
+AUR0137,Centro,2026-01-15,2,62.28,67,Pedicure,31.14
+AUR0138,Nord,2026-11-15,1,85.11,27,Trattamenti viso,85.11
+AUR0139,Centro,2026-05-02,5,427.96,68,Trattamenti drenanti,85.59
+AUR0140,Sud,2026-03-17,3,94.45,145,Hair styling,31.48
+AUR0141,Sud,2026-04-11,4,338.19,155,Trattamenti drenanti,84.55
+AUR0142,Sud,2026-04-28,9,877.27,15,Trattamenti drenanti,97.47
+AUR0143,Centro,2026-01-02,5,201.96,34,Hair styling,40.39
+AUR0144,Isole,2026-04-01,18,485.28,13,Manicure,26.96
+AUR0145,Nord,2026-04-09,16,1572.08,8,Make-up,98.26
+AUR0146,Nord,2026-01-01,15,1030.05,10,Hair styling,68.67
+AUR0147,Sud,2026-01-23,5,317.73,58,Manicure,63.55
+AUR0148,Centro,2026-08-28,4,418.38,58,Make-up,104.6
+AUR0149,Nord,2026-06-04,17,723.99,17,Hair styling,42.59
+AUR0150,Centro,2026-03-30,15,1218.5,17,Trattamenti drenanti,81.23
+AUR0151,Centro,2026-02-11,4,378.74,144,Trattamenti drenanti,94.68
+AUR0152,Isole,2026-04-23,17,1803.43,9,Trattamenti corpo,106.08
+AUR0153,Sud,2026-06-11,14,769.04,17,Trattamenti drenanti,54.93
+AUR0154,Nord,2026-01-02,7,551.74,93,Ciglia e sopracciglia,78.82
+AUR0155,Nord,2026-03-05,4,155.92,233,Manicure,38.98
+AUR0156,Nord,2026-02-25,14,917.39,3,Make-up,65.53
+AUR0157,Centro,2026-11-24,2,112.2,23,Trattamenti corpo,56.1
+AUR0158,Isole,2026-11-07,3,226.13,36,Hair styling,75.38
+AUR0159,Non specificata,2026-03-05,14,1347.9,15,Trattamenti corpo,96.28
+AUR0160,Isole,2026-11-19,1,84.46,12,Hair styling,84.46
+AUR0161,Isole,2026-05-24,7,191.23,80,Hair styling,27.32
+AUR0162,Centro,2026-01-01,6,424.3,27,Make-up,70.72
+AUR0163,Isole,2026-08-01,7,381.66,43,Manicure,54.52
+AUR0164,Nord,2026-01-07,5,353.27,71,Ciglia e sopracciglia,70.65
+AUR0165,Isole,2026-02-20,17,1301.8,7,Trattamenti corpo,76.58
+AUR0166,Nord,2026-03-04,3,164.47,164,Ciglia e sopracciglia,54.82
+AUR0167,Centro,2026-04-14,9,390.31,5,Make-up,43.37
+AUR0168,Nord,2026-04-09,8,365.87,4,Hair styling,45.73
+AUR0169,Centro,2026-04-21,12,970.95,11,Hair styling,80.91
+AUR0170,Sud,2026-08-29,7,695.84,91,Trattamenti drenanti,99.41
+AUR0171,Sud,2026-12-07,3,173.99,7,Pedicure,58.0
+AUR0172,Sud,2026-02-24,10,384.24,13,Ciglia e sopracciglia,38.42
+AUR0173,Sud,2026-02-03,2,212.19,17,Make-up,106.1
+AUR0174,Nord,2026-04-28,14,1039.29,17,Hair styling,74.24
+AUR0175,Isole,2026-01-11,6,603.95,49,Make-up,100.66
+AUR0176,Centro,2026-06-18,10,754.91,6,Trattamenti viso,75.49
+AUR0177,Nord,2026-11-16,1,80.61,3,Trattamenti corpo,80.61
+AUR0178,Centro,2026-05-27,4,239.97,43,Manicure,59.99
+AUR0179,Nord,2026-02-05,2,132.65,128,Make-up,66.32
+AUR0180,Nord,2026-02-02,18,1148.45,2,Hair styling,63.8
+AUR0181,Sud,2026-04-10,18,601.47,5,Ciglia e sopracciglia,33.42
+AUR0182,Centro,2026-05-15,19,1478.73,16,Ciglia e sopracciglia,77.83
+AUR0183,Nord,2026-01-31,2,217.75,159,Hair styling,108.88
+AUR0184,Centro,2025-12-28,2,116.08,186,Hair styling,58.04
+AUR0185,Centro,2026-03-22,20,1707.3,13,Trattamenti drenanti,85.36
+AUR0186,Isole,2026-11-25,1,51.88,15,Manicure,51.88
+AUR0187,Sud,2026-01-23,1,35.05,161,Hair styling,35.05
+AUR0188,Sud,2026-03-05,6,546.17,59,Ciglia e sopracciglia,91.03
+AUR0189,Sud,2026-08-17,3,292.19,24,Trattamenti corpo,97.4
+AUR0190,Nord,2026-05-13,9,620.39,4,Ciglia e sopracciglia,68.93
+AUR0191,Nord,2026-06-09,14,731.76,2,Hair styling,52.27
+AUR0192,Centro,2025-12-30,1,25.21,136,Manicure,25.21
+AUR0193,Centro,2026-02-17,4,209.18,228,Pedicure,52.3
+AUR0194,Centro,2026-06-27,2,75.29,77,Manicure,37.65
+AUR0195,Sud,2026-05-15,20,843.25,4,Ciglia e sopracciglia,42.16
+AUR0196,Isole,2026-04-14,18,1830.22,17,Make-up,101.68
+AUR0197,Nord,2026-10-18,1,89.67,21,Make-up,89.67
+AUR0198,Sud,2026-03-03,2,188.17,183,Make-up,94.08
+AUR0199,Isole,2025-12-20,3,154.62,171,Pedicure,51.54
+AUR0200,Sud,2026-11-30,1,60.32,5,Hair styling,60.32
+AUR0201,Isole,2026-07-13,3,123.25,60,Manicure,41.08
+AUR0202,Isole,2026-03-14,20,912.71,9,Trattamenti viso,45.64
+AUR0203,Sud,2026-01-15,18,1886.31,20,Hair styling,104.8
+AUR0204,Sud,2026-01-28,2,98.26,194,Ciglia e sopracciglia,49.13
+AUR0205,Nord,2026-01-16,5,468.33,35,Ciglia e sopracciglia,93.67
+AUR0206,Nord,2026-03-29,13,420.42,19,Manicure,32.34
+AUR0207,Sud,2026-06-20,17,515.92,6,Manicure,30.35
+AUR0208,Nord,2026-10-23,1,36.58,23,Manicure,36.58
+AUR0209,Sud,2026-05-25,15,481.94,14,Pedicure,32.13
+AUR0210,Nord,2026-06-13,18,1356.91,14,Hair styling,75.38
+AUR0211,Sud,2026-03-12,5,141.73,17,Manicure,28.35
+AUR0212,Sud,2026-11-11,2,86.27,6,Trattamenti viso,43.14
+AUR0213,Isole,2026-11-05,1,32.89,37,Pedicure,32.89
+AUR0214,Isole,2026-02-24,9,555.53,8,Trattamenti corpo,61.73
+AUR0215,Nord,2026-12-03,1,79.23,1,Trattamenti viso,79.23
+AUR0216,Centro,2026-03-18,13,1022.43,11,Ciglia e sopracciglia,78.65
+AUR0217,Nord,2026-03-11,16,805.6,8,Pedicure,50.35
+AUR0218,Sud,2026-10-31,1,99.27,11,Trattamenti drenanti,99.27
+AUR0219,Isole,2026-06-21,7,449.55,34,Trattamenti corpo,64.22
+AUR0220,Isole,2025-12-29,4,293.9,216,Trattamenti drenanti,73.47
+AUR0221,Nord,2026-11-28,2,177.19,0,Trattamenti viso,88.6
+AUR0222,Centro,2026-05-29,3,209.18,52,Ciglia e sopracciglia,69.73
+AUR0223,Centro,2026-01-29,9,480.59,10,Make-up,53.4
+AUR0224,Nord,2026-05-09,7,675.44,23,Trattamenti drenanti,96.49
+AUR0225,Sud,2026-01-12,16,1687.43,18,Trattamenti corpo,105.46
+AUR0226,Isole,2026-03-21,11,1157.05,15,Make-up,105.19
+AUR0227,Sud,2026-01-28,4,187.55,123,Manicure,46.89
+AUR0228,Centro,2026-09-06,2,197.05,74,Make-up,98.52
+AUR0229,Sud,2025-12-25,4,368.09,206,Make-up,92.02
+AUR0230,Nord,2026-01-09,3,353.12,33,Hair styling,117.71
+AUR0231,Isole,2026-12-03,1,66.2,6,Hair styling,66.2
+AUR0232,Isole,2026-06-19,7,345.78,32,Non specificata,49.4
+AUR0233,Nord,2026-07-12,4,223.9,42,Trattamenti drenanti,55.98
+AUR0234,Sud,2026-06-08,7,310.38,77,Hair styling,44.34
+AUR0235,Sud,2026-05-03,12,564.08,20,Pedicure,47.01
+AUR0236,Isole,2026-11-21,2,85.98,16,Pedicure,42.99
+AUR0237,Nord,2026-02-24,9,500.13,4,Pedicure,55.57
+AUR0238,Centro,2026-06-15,14,836.15,10,Pedicure,59.72
+AUR0239,Centro,2026-05-07,5,368.04,17,Ciglia e sopracciglia,73.61
+AUR0240,Isole,2026-01-29,8,789.76,3,Hair styling,98.72
+AUR0241,Isole,2026-01-18,3,174.19,161,Trattamenti drenanti,58.06
+AUR0242,Centro,2025-12-24,1,45.53,188,Make-up,45.53
+AUR0243,Nord,2025-12-25,4,286.02,230,Ciglia e sopracciglia,71.5
+AUR0244,Sud,2026-06-17,3,232.16,84,Trattamenti viso,77.39
+AUR0245,Nord,2026-05-24,9,699.19,3,Trattamenti viso,77.69
+AUR0246,Sud,2026-03-13,4,243.13,175,Trattamenti viso,60.78
+AUR0247,Sud,2026-08-30,4,252.65,28,Trattamenti corpo,63.16
+AUR0248,Nord,2026-02-05,2,148.94,224,Make-up,74.47
+AUR0249,Isole,2026-03-10,4,235.56,120,Trattamenti drenanti,58.89
+AUR0250,Centro,2026-03-25,1,50.77,226,Pedicure,50.77
+AUR0251,Nord,2026-01-07,8,397.51,17,Pedicure,49.69
+AUR0252,Isole,2026-02-14,7,183.38,75,Pedicure,26.2
+AUR0253,Centro,2026-02-08,3,344.79,156,Make-up,114.93
+AUR0254,Nord,2026-02-22,10,467.01,6,Trattamenti viso,46.7
+AUR0255,Sud,2026-01-11,8,523.92,19,Hair styling,65.49
+AUR0256,Centro,2026-03-12,3,76.82,57,Pedicure,25.61
+AUR0257,Nord,2026-03-24,1,76.38,158,Make-up,76.38
+AUR0258,Sud,2026-10-22,3,131.85,43,Manicure,43.95
+AUR0259,Sud,2026-05-06,6,502.54,66,Trattamenti drenanti,83.76
+AUR0260,Centro,2026-02-22,15,473.88,18,Pedicure,31.59
+AUR0261,Sud,2026-04-05,7,685.89,19,Trattamenti drenanti,97.98
+AUR0262,Sud,2026-02-16,3,346.71,238,Make-up,115.57
+AUR0263,Centro,2026-02-27,9,793.45,17,Ciglia e sopracciglia,88.16
+AUR0264,Sud,2026-06-25,4,355.01,86,Trattamenti drenanti,88.75
+AUR0265,Isole,2026-04-21,3,233.48,150,Non specificata,77.83
+AUR0266,Nord,2026-12-06,1,64.17,9,Trattamenti drenanti,64.17
+AUR0267,Centro,2026-12-05,3,327.95,8,Make-up,109.32
+AUR0268,Nord,2026-11-28,1,60.88,12,Trattamenti drenanti,60.88
+AUR0269,Sud,2026-06-03,6,290.19,18,Pedicure,48.36
+AUR0270,Centro,2026-03-31,20,1307.51,9,Make-up,65.38
+AUR0271,Nord,2026-04-21,4,196.83,173,Manicure,49.21
+AUR0272,Nord,2026-02-16,4,317.76,190,Trattamenti corpo,79.44
+AUR0273,Sud,2026-01-19,1,33.31,152,Pedicure,33.31
+AUR0274,Nord,2026-03-09,2,92.84,209,Manicure,46.42
+AUR0275,Isole,2025-12-18,4,361.73,99,Ciglia e sopracciglia,90.43
+AUR0276,Isole,2026-05-15,6,292.28,40,Make-up,48.71
+AUR0277,Nord,2026-10-24,1,82.69,14,Make-up,82.69
+AUR0278,Sud,2026-08-19,4,196.55,94,Manicure,49.14
+AUR0279,Isole,2026-11-16,3,132.66,18,Trattamenti corpo,44.22
+AUR0280,Nord,2026-11-19,3,122.4,1,Hair styling,40.8
+AUR0281,Isole,2025-12-26,4,247.6,229,Trattamenti drenanti,61.9
+AUR0282,Sud,2026-05-17,15,422.05,16,Pedicure,28.14
+AUR0283,Centro,2026-09-07,2,146.17,91,Make-up,73.08
+AUR0284,Nord,2026-06-14,19,1633.71,10,Ciglia e sopracciglia,85.98
+AUR0285,Sud,2026-01-11,3,173.88,75,Trattamenti corpo,57.96
+AUR0286,Isole,2026-02-23,14,533.02,1,Pedicure,38.07
+AUR0287,Nord,2026-07-24,4,352.52,27,Make-up,88.13
+AUR0288,Centro,2026-02-07,5,502.03,23,Hair styling,100.41
+AUR0289,Sud,2026-02-19,16,1792.03,10,Make-up,112.0
+AUR0290,Non specificata,2026-04-08,4,218.54,51,Trattamenti viso,54.64
+AUR0291,Isole,2026-03-13,19,950.76,7,Manicure,50.04
+AUR0292,Centro,2026-01-08,17,664.32,1,Manicure,39.08
+AUR0293,Nord,2026-03-04,3,301.19,227,Trattamenti corpo,100.4
+AUR0294,Sud,2026-04-12,6,281.24,29,Hair styling,46.87
+AUR0295,Sud,2026-06-10,17,1130.5,9,Trattamenti drenanti,66.5
+AUR0296,Nord,2025-12-29,2,105.69,16,Trattamenti viso,52.84
+AUR0297,Sud,2026-11-23,3,197.04,9,Hair styling,65.68
+AUR0298,Sud,2026-05-28,19,793.58,14,Trattamenti viso,41.77
+AUR0299,Centro,2026-07-29,6,215.98,50,Ciglia e sopracciglia,36.0
+AUR0300,Nord,2026-02-10,16,605.5,8,Pedicure,37.84
+AUR0301,Centro,2026-06-08,8,628.19,2,Trattamenti viso,78.52
+AUR0302,Isole,2026-04-02,6,357.62,22,Manicure,59.6
+AUR0303,Centro,2026-07-13,4,89.42,84,Manicure,22.36
+AUR0304,Isole,2026-05-30,2,196.9,49,Make-up,98.45
+AUR0305,Centro,2026-12-03,2,56.21,11,Pedicure,28.1
+AUR0306,Nord,2026-01-19,3,132.27,166,Hair styling,44.09
+AUR0307,Isole,2026-04-04,2,200.99,69,Make-up,100.5
+AUR0308,Nord,2026-02-01,15,1066.78,20,Trattamenti drenanti,71.12
+AUR0309,Centro,2026-11-18,3,80.71,7,Hair styling,26.9
+AUR0310,Isole,2026-03-05,8,634.38,20,Trattamenti drenanti,79.3
+AUR0311,Centro,2026-01-21,2,145.75,30,Trattamenti drenanti,72.88
+AUR0312,Isole,2026-01-30,11,640.07,1,Make-up,58.19
+AUR0313,Nord,2026-03-08,12,1379.48,2,Make-up,114.96
+AUR0314,Nord,2026-02-06,3,159.54,171,Non specificata,53.18
+AUR0315,Centro,2026-01-30,3,171.54,125,Pedicure,57.18
+AUR0316,Sud,2026-11-19,1,54.6,19,Trattamenti corpo,54.6
+AUR0317,Sud,2026-07-29,7,530.72,96,Trattamenti viso,75.82
+AUR0318,Centro,2026-01-14,13,1149.87,3,Trattamenti drenanti,88.45
+AUR0319,Isole,2026-04-09,12,505.76,3,Ciglia e sopracciglia,42.15
+AUR0320,Centro,2026-06-01,9,513.1,10,Manicure,57.01
+AUR0321,Nord,2026-03-29,7,578.16,79,Non specificata,82.59
+AUR0322,Centro,2026-10-20,3,173.72,34,Ciglia e sopracciglia,57.91
+AUR0323,Nord,2026-10-19,2,140.86,7,Hair styling,70.43
+AUR0324,Isole,2026-04-03,11,777.91,13,Trattamenti viso,70.72
+AUR0325,Isole,2026-01-16,4,386.02,132,Trattamenti drenanti,96.5
+AUR0326,Isole,2026-11-12,3,120.08,5,Make-up,40.03
+AUR0327,Sud,2026-05-02,5,203.21,37,Ciglia e sopracciglia,40.64
+AUR0328,Sud,2025-12-17,2,142.07,16,Hair styling,71.04
+AUR0329,Centro,2026-07-15,2,82.43,97,Hair styling,41.22
+AUR0330,Nord,2026-01-16,10,799.9,7,Trattamenti viso,79.99
+AUR0331,Isole,2025-12-23,5,439.54,54,Trattamenti viso,87.91
+AUR0332,Sud,2026-10-20,1,47.95,51,Pedicure,47.95
+AUR0333,Centro,2025-12-25,12,820.03,20,Trattamenti corpo,68.34
+AUR0334,Isole,2026-06-14,18,752.48,14,Hair styling,41.8
+AUR0335,Nord,2026-02-08,14,551.13,2,Ciglia e sopracciglia,39.37
+AUR0336,Nord,2026-04-03,12,932.02,10,Ciglia e sopracciglia,77.67
+AUR0337,Isole,2026-04-17,1,40.85,132,Trattamenti corpo,40.85
+AUR0338,Centro,2026-11-20,1,31.14,17,Hair styling,31.14
+AUR0339,Isole,2026-03-05,4,169.91,77,Pedicure,42.48
+AUR0340,Isole,2026-02-24,17,1708.95,4,Trattamenti corpo,100.53
+AUR0341,Isole,2026-06-19,4,220.34,66,Pedicure,55.08
+AUR0342,Centro,2026-07-29,6,598.53,78,Non specificata,99.76
+AUR0343,Nord,2026-02-12,9,463.98,16,Trattamenti viso,51.55
+AUR0344,Non specificata,2026-01-20,6,545.86,42,Make-up,90.98
+AUR0345,Centro,2026-02-07,2,187.83,93,Trattamenti drenanti,93.92
+AUR0346,Sud,2026-03-20,4,342.24,83,Trattamenti drenanti,85.56
+AUR0347,Nord,2026-05-31,6,275.61,86,Trattamenti corpo,45.94
+AUR0348,Sud,2026-03-04,10,357.87,3,Trattamenti viso,35.79
+AUR0349,Nord,2026-01-20,3,106.14,45,Pedicure,35.38
+AUR0350,Sud,2026-02-10,4,149.68,42,Pedicure,37.42
+AUR0351,Centro,2025-12-22,7,351.26,22,Hair styling,50.18
+AUR0352,Centro,2026-01-16,4,411.69,211,Trattamenti corpo,102.92
+AUR0353,Isole,2026-11-01,1,66.01,8,Trattamenti drenanti,66.01
+AUR0354,Centro,2026-05-03,11,603.44,4,Manicure,54.86
+AUR0355,Nord,2026-02-19,14,783.22,18,Trattamenti viso,55.94
+AUR0356,Isole,2025-12-25,7,317.69,27,Pedicure,45.38
+AUR0357,Sud,2026-05-20,19,988.86,2,Trattamenti drenanti,52.05
+AUR0358,Sud,2026-03-10,2,118.88,39,Trattamenti viso,59.44
+AUR0359,Centro,2025-12-21,1,58.01,233,Pedicure,58.01
+AUR0360,Non specificata,2026-02-08,5,214.95,46,Pedicure,42.99
+AUR0361,Nord,2026-05-10,7,640.91,53,Trattamenti drenanti,91.56
+AUR0362,Nord,2026-08-22,6,332.85,27,Trattamenti corpo,55.48
+AUR0363,Centro,2026-01-14,5,313.02,89,Trattamenti drenanti,62.6
+AUR0364,Centro,2026-08-18,5,263.79,43,Manicure,52.76
+AUR0365,Centro,2026-01-27,3,308.07,171,Hair styling,102.69
+AUR0366,Sud,2026-06-13,5,344.7,91,Trattamenti corpo,68.94
+AUR0367,Nord,2026-01-15,4,213.07,122,Hair styling,53.27
+AUR0368,Sud,2026-03-24,2,160.8,158,Trattamenti corpo,80.4
+AUR0369,Nord,2026-03-02,15,1115.84,10,Trattamenti drenanti,74.39
+AUR0370,Isole,2026-03-05,12,1193.61,3,Trattamenti viso,99.47
+AUR0371,Isole,2026-04-18,17,496.09,2,Manicure,29.18
+AUR0372,Centro,2026-02-13,14,822.66,2,Hair styling,58.76
+AUR0373,Nord,2026-01-08,13,1098.04,10,Trattamenti viso,84.46
+AUR0374,Centro,2026-11-24,2,102.47,13,Pedicure,51.24
+AUR0375,Nord,2026-06-01,18,804.2,16,Trattamenti viso,44.68
+AUR0376,Sud,2026-04-26,10,387.3,5,Ciglia e sopracciglia,38.73
+AUR0377,Sud,2026-04-18,4,436.75,129,Hair styling,109.19
+AUR0378,Sud,2026-05-15,13,705.51,8,Make-up,54.27
+AUR0379,Centro,2026-03-07,4,342.38,179,Ciglia e sopracciglia,85.6
+AUR0380,Isole,2026-02-22,14,954.2,4,Trattamenti viso,68.16
+AUR0381,Sud,2026-04-02,17,1289.22,20,Trattamenti drenanti,75.84
+AUR0382,Centro,2026-11-07,2,156.24,17,Trattamenti drenanti,78.12
+AUR0383,Isole,2026-02-10,7,256.89,38,Pedicure,36.7
+AUR0384,Centro,2026-01-10,1,106.01,150,Make-up,106.01
+AUR0385,Sud,2026-10-27,2,137.74,48,Trattamenti drenanti,68.87
+AUR0386,Centro,2025-12-27,1,91.5,211,Trattamenti corpo,91.5
+AUR0387,Sud,2026-02-23,20,1247.62,1,Trattamenti viso,62.38
+AUR0388,Isole,2026-05-05,18,708.24,15,Pedicure,39.35
+AUR0389,Centro,2026-11-30,3,174.78,8,Pedicure,58.26
+AUR0390,Nord,2025-12-27,1,56.74,129,Trattamenti viso,56.74
+AUR0391,Nord,2025-12-30,2,64.58,237,Manicure,32.29
+AUR0392,Nord,2026-07-20,6,190.01,33,Manicure,31.67
+AUR0393,Centro,2026-07-02,6,329.33,78,Make-up,54.89
+AUR0394,Nord,2026-12-01,1,37.68,3,Hair styling,37.68
+AUR0395,Isole,2026-05-13,9,545.22,3,Ciglia e sopracciglia,60.58
+AUR0396,Nord,2026-02-11,1,32.88,173,Pedicure,32.88
+AUR0397,Isole,2026-02-24,3,143.98,203,Pedicure,47.99
+AUR0398,Isole,2026-05-26,7,339.24,21,Hair styling,48.46
+AUR0399,Isole,2026-12-01,2,178.27,9,Ciglia e sopracciglia,89.14
+AUR0400,Centro,2026-12-02,1,26.18,3,Pedicure,26.18
